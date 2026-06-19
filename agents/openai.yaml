@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java/Vue Startup"
+  short_description: "Start and verify Java backends with Vue/Vite frontends."
+  default_prompt: "Use $java-vue-startup to start and verify this Java backend plus Vue frontend without rediscovering local toolchain pitfalls."
